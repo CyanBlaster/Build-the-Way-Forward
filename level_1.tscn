@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://crpxsb547hw6j"]
+
+[ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://player.tscn" id="1_hbghi"]
+[ext_resource type="Texture2D" uid="uid://dqaxkquumn8ut" path="res://icon.svg" id="2_hn12h"]
+[ext_resource type="PackedScene" uid="uid://dk2q7ntlpcfc3" path="res://box.tscn" id="3_hn12h"]
+[ext_resource type="PackedScene" uid="uid://bi4iciajhaya4" path="res://small_box.tscn" id="4_ihfcg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ihfcg"]
+size = Vector2(1164, 3559)
+
+[node name="Level 1" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_hbghi")]
+position = Vector2(115, 174)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(572, 2362.5)
+shape = SubResource("RectangleShape2D_ihfcg")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(573.00006, 616)
+scale = Vector2(9.1015625, 0.53125)
+texture = ExtResource("2_hn12h")
+
+[node name="box" parent="." instance=ExtResource("3_hn12h")]
+position = Vector2(340, 334)
+
+[node name="small box" parent="." instance=ExtResource("4_ihfcg")]
+position = Vector2(719, 274)
