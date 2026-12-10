@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3 uid="uid://crpxsb547hw6j"]
+
+[ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="1_6444e"]
+[ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="2_evi0p"]
+[ext_resource type="PackedScene" uid="uid://dk2q7ntlpcfc3" path="res://Scenes/box.tscn" id="4_xrdnt"]
+[ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="5_6444e"]
+[ext_resource type="PackedScene" uid="uid://bi4iciajhaya4" path="res://Scenes/small_box.tscn" id="5_wrinw"]
+
+[node name="Level 1" type="Node2D"]
+
+[node name="Goal" parent="." instance=ExtResource("1_6444e")]
+position = Vector2(1076, 502)
+
+[node name="Player" parent="." instance=ExtResource("2_evi0p")]
+position = Vector2(115, 174)
+
+[node name="box" parent="." instance=ExtResource("4_xrdnt")]
+position = Vector2(573, 477)
+
+[node name="box2" parent="." instance=ExtResource("4_xrdnt")]
+position = Vector2(576, 310)
+
+[node name="small box" parent="." instance=ExtResource("5_wrinw")]
+position = Vector2(589, 440)
+
+[node name="small box2" parent="." instance=ExtResource("5_wrinw")]
+position = Vector2(656, 440)
+
+[node name="Label" type="Label" parent="."]
+offset_left = 184.0
+offset_top = 342.0
+offset_right = 543.0
+offset_bottom = 417.0
+text = "Looks like you can't jump over this.
+
+Maybe some divine interference could fix this?"
+
+[node name="ground" parent="." instance=ExtResource("5_6444e")]

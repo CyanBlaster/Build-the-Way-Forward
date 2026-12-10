@@ -10,8 +10,9 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if(dragging):
 		position = get_global_mouse_position()
-	if not is_on_floor(): 
-		velocity += get_gravity() * delta * 0.5
+	else:
+		if not is_on_floor(): 
+			velocity += get_gravity() * delta * 0.5
 	move_and_slide()
 
 

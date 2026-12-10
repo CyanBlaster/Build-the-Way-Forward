@@ -1,0 +1,54 @@
+[gd_scene load_steps=7 format=3 uid="uid://c0u8y1dc82ht6"]
+
+[ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="1_s8nj6"]
+[ext_resource type="Texture2D" uid="uid://dqaxkquumn8ut" path="res://Sprites/icon.svg" id="2_vwg62"]
+[ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="3_qf6rc"]
+[ext_resource type="PackedScene" uid="uid://c0t6laxmnrgtf" path="res://Scenes/long_box.tscn" id="4_53xsp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1jdk1"]
+size = Vector2(181, 3559)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_16pka"]
+size = Vector2(349, 3573)
+
+[node name="level_3" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_s8nj6")]
+position = Vector2(58, 548)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(80.5, 2362.5)
+shape = SubResource("RectangleShape2D_1jdk1")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(80.25, 616)
+scale = Vector2(1.4023433, 0.53125)
+texture = ExtResource("2_vwg62")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(974.5, 2384.5)
+shape = SubResource("RectangleShape2D_16pka")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2"]
+position = Vector2(975, 629)
+scale = Vector2(2.7460945, 0.53125)
+texture = ExtResource("2_vwg62")
+
+[node name="Goal" parent="." instance=ExtResource("3_qf6rc")]
+position = Vector2(1073, 513)
+
+[node name="long_box" parent="." instance=ExtResource("4_53xsp")]
+position = Vector2(737, 573)
+
+[node name="long_box2" parent="." instance=ExtResource("4_53xsp")]
+position = Vector2(737, 536)
+
+[node name="long_box3" parent="." instance=ExtResource("4_53xsp")]
+position = Vector2(735, 464)
+
+[node name="long_box4" parent="." instance=ExtResource("4_53xsp")]
+position = Vector2(736, 500)

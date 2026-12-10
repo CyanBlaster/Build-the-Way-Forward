@@ -1,0 +1,53 @@
+[gd_scene load_steps=8 format=3 uid="uid://b5uvx74by0j1e"]
+
+[ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="1_smnlx"]
+[ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="2_12fag"]
+[ext_resource type="Texture2D" uid="uid://dqaxkquumn8ut" path="res://Sprites/icon.svg" id="3_12fag"]
+[ext_resource type="PackedScene" uid="uid://dk2q7ntlpcfc3" path="res://Scenes/box.tscn" id="4_1q6tm"]
+[ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="5_v36qu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v36qu"]
+size = Vector2(312, 307)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12fag"]
+size = Vector2(306, 113)
+
+[node name="level 2" type="Node2D"]
+
+[node name="Goal" parent="." instance=ExtResource("1_smnlx")]
+position = Vector2(1042, 498)
+
+[node name="Player" parent="." instance=ExtResource("2_12fag")]
+position = Vector2(98, 512)
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+position = Vector2(1382, -242)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(-795, 671.5)
+shape = SubResource("RectangleShape2D_v36qu")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2"]
+position = Vector2(-795.74994, 672)
+scale = Vector2(2.4492185, 2.390625)
+texture = ExtResource("3_12fag")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="."]
+position = Vector2(945, -593)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3"]
+position = Vector2(-798, 766.5)
+shape = SubResource("RectangleShape2D_12fag")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D3"]
+position = Vector2(-795.74994, 767)
+scale = Vector2(2.4492185, 0.90625)
+texture = ExtResource("3_12fag")
+
+[node name="box" parent="." instance=ExtResource("4_1q6tm")]
+position = Vector2(6, 8)
+
+[node name="box2" parent="." instance=ExtResource("4_1q6tm")]
+position = Vector2(133, 10)
+
+[node name="ground" parent="." instance=ExtResource("5_v36qu")]
