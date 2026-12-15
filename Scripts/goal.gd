@@ -12,5 +12,7 @@ func _on_body_entered(body: Node2D) -> void:
 			get_tree().change_scene_to_file("res://Scenes/level_3.tscn")
 		elif(global.level == 4):
 			get_tree().change_scene_to_file("res://Scenes/level_4.tscn")
+		elif(global.level == 5):
+			get_tree().change_scene_to_file("res://Scenes/level_5.tscn")
 		else:
 			get_tree().change_scene_to_file("res://Scenes/level_1.tscn")

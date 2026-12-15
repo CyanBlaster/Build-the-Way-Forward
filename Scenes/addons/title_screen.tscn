@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dnbrjdy8qitwx"]
+
+[node name="title_screen" type="Node2D"]
+
+[node name="Button" type="Button" parent="."]
+offset_left = 535.0
+offset_top = 441.0
+offset_right = 576.0
+offset_bottom = 472.0
+text = "play"

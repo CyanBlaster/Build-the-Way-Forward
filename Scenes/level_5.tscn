@@ -1,0 +1,23 @@
+[gd_scene load_steps=6 format=3 uid="uid://75rmfjhewtv8"]
+
+[ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="1_cp4ax"]
+[ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="2_br4so"]
+[ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="3_8ons7"]
+[ext_resource type="PackedScene" uid="uid://7dqpl0287qn4" path="res://Scenes/enemy.tscn" id="4_br4so"]
+[ext_resource type="PackedScene" uid="uid://cdiko1a5y7di7" path="res://Scenes/arrow_collectible.tscn" id="5_8ons7"]
+
+[node name="level_5" type="Node2D"]
+
+[node name="Goal" parent="." instance=ExtResource("1_cp4ax")]
+position = Vector2(1080, 499)
+
+[node name="Player" parent="." instance=ExtResource("2_br4so")]
+position = Vector2(159, 543)
+
+[node name="ground" parent="." instance=ExtResource("3_8ons7")]
+
+[node name="enemy" parent="." instance=ExtResource("4_br4so")]
+position = Vector2(696, 545)
+
+[node name="Arrow Collectible" parent="." instance=ExtResource("5_8ons7")]
+position = Vector2(291, 556)

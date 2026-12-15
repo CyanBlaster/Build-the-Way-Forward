@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://7dqpl0287qn4"]
+
+[ext_resource type="Texture2D" uid="uid://dqaxkquumn8ut" path="res://Sprites/icon.svg" id="1_4gyqm"]
+[ext_resource type="Script" uid="uid://bg0np14wjqwf1" path="res://Scripts/enemy.gd" id="1_qi2p4"]
+[ext_resource type="Texture2D" uid="uid://b10xsgfg5jms5" path="res://Sprites/Flag_of_Libya_(1977–2011).svg.webp" id="2_qi2p4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iifgy"]
+size = Vector2(52, 55)
+
+[node name="enemy" type="CharacterBody2D"]
+script = ExtResource("1_qi2p4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_iifgy")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0.5, 1.5000019)
+scale = Vector2(0.4140625, 0.42968753)
+texture = ExtResource("1_4gyqm")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(-8.755565, -2.3992033)
+rotation = 0.2268928
+scale = Vector2(0.048104316, 0.010939742)
+texture = ExtResource("2_qi2p4")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(9.237742, -2.384762)
+rotation = -0.2268928
+scale = Vector2(0.043890987, 0.014907814)
+texture = ExtResource("2_qi2p4")
