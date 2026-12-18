@@ -1,7 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://ixfevwau4uym"]
+[gd_scene load_steps=5 format=3 uid="uid://bvvulu0vqpf5c"]
 
-[ext_resource type="Texture2D" uid="uid://bnpmfewy0mfc5" path="res://Sprites/sand.jpg" id="1_fvrnn"]
 [ext_resource type="Script" uid="uid://caqd1gdnj3jbb" path="res://Scripts/sander.gd" id="1_np44e"]
+[ext_resource type="Texture2D" uid="uid://bnpmfewy0mfc5" path="res://Sprites/sand.jpg" id="2_87doa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fvrnn"]
 size = Vector2(26, 26)
@@ -16,7 +16,7 @@ script = ExtResource("1_np44e")
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(28.000008, 1.0000038)
 scale = Vector2(0.10156249, 0.10156249)
-texture = ExtResource("1_fvrnn")
+texture = ExtResource("2_87doa")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(28, 1)

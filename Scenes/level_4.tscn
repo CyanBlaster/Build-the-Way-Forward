@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="2_f6i20"]
 [ext_resource type="PackedScene" uid="uid://dnwpylh8mil26" path="res://Scenes/spikes.tscn" id="3_dvrgg"]
 [ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="4_wk15n"]
-[ext_resource type="PackedScene" uid="uid://ixfevwau4uym" path="res://Scenes/addons/sander.tscn" id="5_f6i20"]
+[ext_resource type="PackedScene" uid="uid://bvvulu0vqpf5c" path="res://Scenes/sander.tscn" id="5_f6i20"]
 
 [node name="level_4" type="Node2D"]
 
@@ -32,12 +32,6 @@ position = Vector2(422, 342)
 [node name="ground" parent="." instance=ExtResource("4_wk15n")]
 position = Vector2(2, -209)
 
-[node name="Sander" parent="." instance=ExtResource("5_f6i20")]
-position = Vector2(153, 342)
-
-[node name="Sander2" parent="." instance=ExtResource("5_f6i20")]
-position = Vector2(244, 337)
-
 [node name="Label" type="Label" parent="."]
 offset_left = 384.0
 offset_top = 132.0
@@ -47,3 +41,9 @@ text = "Fun Fact: You can sand sharp things to dull them!"
 
 [node name="Goal" parent="." instance=ExtResource("1_wi344")]
 position = Vector2(1066, 285)
+
+[node name="Sander" parent="." instance=ExtResource("5_f6i20")]
+position = Vector2(176, 182)
+
+[node name="Sander2" parent="." instance=ExtResource("5_f6i20")]
+position = Vector2(123, 285)
