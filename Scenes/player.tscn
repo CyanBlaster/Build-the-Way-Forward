@@ -8,7 +8,7 @@ radius = 29.0
 height = 74.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cvnsp"]
-size = Vector2(62, 76)
+size = Vector2(60, 76)
 
 [node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("arrowtracker")]
 script = ExtResource("1_4flbx")
@@ -18,8 +18,8 @@ arrowtracker = NodePath("Label")
 shape = SubResource("CapsuleShape2D_4flbx")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(-0.5000006, 1)
-scale = Vector2(0.44531247, 0.5859375)
+position = Vector2(4.23193e-06, 1)
+scale = Vector2(0.45312506, 0.5859375)
 texture = ExtResource("2_onrkg")
 
 [node name="Label" type="Label" parent="."]
@@ -35,4 +35,5 @@ text = "Arrows: 0"
 position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_cvnsp")
 
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

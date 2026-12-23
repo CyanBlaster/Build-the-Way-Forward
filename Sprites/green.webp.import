@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3prygkhfwta8"
-path="res://.godot/imported/spikes10.png-45f18c19e5a09d954eb8020e6575bb59.ctex"
+uid="uid://b10xsgfg5jms5"
+path="res://.godot/imported/green.webp-b97c9eef072828353acdbea8e082e716.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/spikes10.png"
-dest_files=["res://.godot/imported/spikes10.png-45f18c19e5a09d954eb8020e6575bb59.ctex"]
+source_file="res://Sprites/green.webp"
+dest_files=["res://.godot/imported/green.webp-b97c9eef072828353acdbea8e082e716.ctex"]
 
 [params]
 

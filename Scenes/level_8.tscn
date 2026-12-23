@@ -1,0 +1,61 @@
+[gd_scene load_steps=6 format=3 uid="uid://dl3q0cxg0vubc"]
+
+[ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="1_xg18f"]
+[ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="2_w8c7v"]
+[ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="3_eowa8"]
+[ext_resource type="PackedScene" uid="uid://bi4iciajhaya4" path="res://Scenes/small_box.tscn" id="4_u4qav"]
+[ext_resource type="PackedScene" uid="uid://dk2q7ntlpcfc3" path="res://Scenes/box.tscn" id="5_u4qav"]
+
+[node name="level_8" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_xg18f")]
+position = Vector2(36, 400)
+
+[node name="Goal" parent="." instance=ExtResource("2_w8c7v")]
+position = Vector2(1075, 9)
+
+[node name="ground" parent="." instance=ExtResource("3_eowa8")]
+position = Vector2(11, -95)
+
+[node name="ground2" parent="." instance=ExtResource("3_eowa8")]
+position = Vector2(918, -492)
+
+[node name="small box" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(504, 316)
+
+[node name="small box2" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(430, 464)
+
+[node name="small box3" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(478, 464)
+
+[node name="small box4" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(527, 365)
+
+[node name="small box5" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(479, 365)
+
+[node name="small box6" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(550, 414)
+
+[node name="small box7" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(502, 415)
+
+[node name="small box8" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(454, 415)
+
+[node name="small box9" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(573, 464)
+
+[node name="small box10" parent="." instance=ExtResource("4_u4qav")]
+position = Vector2(526, 463)
+
+[node name="box" parent="." instance=ExtResource("5_u4qav")]
+position = Vector2(712, 384)
+
+[node name="Label" type="Label" parent="."]
+offset_left = 396.0
+offset_top = 87.0
+offset_right = 569.0
+offset_bottom = 110.0
+text = "How high can you get?"

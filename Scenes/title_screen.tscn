@@ -1,10 +1,44 @@
-[gd_scene format=3 uid="uid://dr3fgrtja4jie"]
+[gd_scene load_steps=5 format=3 uid="uid://dnbrjdy8qitwx"]
+
+[ext_resource type="Script" uid="uid://dakxtxj5vj1rd" path="res://Scenes/title_screen.gd" id="1_klylv"]
+[ext_resource type="Texture2D" uid="uid://c3ftahyi8v2ox" path="res://Sprites/Terraria_Background.png" id="2_4gxqj"]
+[ext_resource type="Texture2D" uid="uid://dssutup7qcbx" path="res://Sprites/title_screen_icon.png" id="3_twnyg"]
+
+[sub_resource type="Theme" id="Theme_4gxqj"]
 
 [node name="title_screen" type="Node2D"]
+script = ExtResource("1_klylv")
+
+[node name="TerrariaBackground" type="Sprite2D" parent="."]
+position = Vector2(583, 338)
+texture = ExtResource("2_4gxqj")
+region_enabled = true
+region_rect = Rect2(591.9487, 0, 1428.251, 673.65784)
 
 [node name="Button" type="Button" parent="."]
-offset_left = 535.0
-offset_top = 441.0
-offset_right = 576.0
-offset_bottom = 472.0
-text = "play"
+offset_left = 531.0
+offset_top = 432.0
+offset_right = 603.0
+offset_bottom = 485.0
+theme_override_font_sizes/font_size = 32
+text = "Play!"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 376.0
+offset_top = 170.0
+offset_right = 760.0
+offset_bottom = 349.0
+theme = SubResource("Theme_4gxqj")
+theme_override_colors/font_color = Color(0.4267027, 0.17487992, 0.6027341, 1)
+theme_override_colors/font_outline_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "Unseen
+Interference"
+horizontal_alignment = 1
+
+[node name="TitleScreenIcon" type="Sprite2D" parent="."]
+position = Vector2(897, 503)
+scale = Vector2(4.578125, 4.578125)
+texture = ExtResource("3_twnyg")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

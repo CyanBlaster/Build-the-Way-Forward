@@ -1,0 +1,85 @@
+[gd_scene load_steps=9 format=3 uid="uid://dwkpbbclahur7"]
+
+[ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="1_yeb0u"]
+[ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="2_t785m"]
+[ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="3_t785m"]
+[ext_resource type="PackedScene" uid="uid://7dqpl0287qn4" path="res://Scenes/enemy.tscn" id="4_i7t2s"]
+[ext_resource type="PackedScene" uid="uid://cdiko1a5y7di7" path="res://Scenes/arrow_collectible.tscn" id="5_pqfbu"]
+[ext_resource type="PackedScene" uid="uid://dk2q7ntlpcfc3" path="res://Scenes/box.tscn" id="6_etsvn"]
+[ext_resource type="PackedScene" uid="uid://b6hpisppommtt" path="res://Scenes/unmovable_box.tscn" id="7_pqfbu"]
+[ext_resource type="PackedScene" uid="uid://ddth2blsybra2" path="res://Scenes/lava.tscn" id="8_etsvn"]
+
+[node name="level_10" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_yeb0u")]
+position = Vector2(60, 368)
+
+[node name="Goal" parent="." instance=ExtResource("2_t785m")]
+position = Vector2(1069, 65)
+
+[node name="ground" parent="." instance=ExtResource("3_t785m")]
+position = Vector2(-486, -180)
+
+[node name="ground2" parent="." instance=ExtResource("3_t785m")]
+position = Vector2(1042, -172)
+
+[node name="ground3" parent="." instance=ExtResource("3_t785m")]
+position = Vector2(296, 0)
+
+[node name="enemy" parent="." instance=ExtResource("4_i7t2s")]
+position = Vector2(502, 43)
+
+[node name="enemy5" parent="." instance=ExtResource("4_i7t2s")]
+position = Vector2(416, 112)
+
+[node name="enemy4" parent="." instance=ExtResource("4_i7t2s")]
+position = Vector2(496, 143)
+
+[node name="enemy2" parent="." instance=ExtResource("4_i7t2s")]
+position = Vector2(580, 11)
+
+[node name="enemy3" parent="." instance=ExtResource("4_i7t2s")]
+position = Vector2(643, 31)
+
+[node name="Arrow Collectible" parent="." instance=ExtResource("5_pqfbu")]
+position = Vector2(163, 382)
+
+[node name="Arrow Collectible2" parent="." instance=ExtResource("5_pqfbu")]
+position = Vector2(163, 312)
+
+[node name="Arrow Collectible3" parent="." instance=ExtResource("5_pqfbu")]
+position = Vector2(168, 354)
+
+[node name="Arrow Collectible4" parent="." instance=ExtResource("5_pqfbu")]
+position = Vector2(215, 356)
+
+[node name="Arrow Collectible5" parent="." instance=ExtResource("5_pqfbu")]
+position = Vector2(130, 345)
+
+[node name="box" parent="." instance=ExtResource("6_etsvn")]
+position = Vector2(567, 75)
+
+[node name="box2" parent="." instance=ExtResource("6_etsvn")]
+position = Vector2(565, 192)
+
+[node name="box3" parent="." instance=ExtResource("6_etsvn")]
+position = Vector2(563, 302)
+
+[node name="Label" type="Label" parent="."]
+offset_left = -32.0
+offset_top = 101.0
+offset_right = 418.0
+offset_bottom = 124.0
+theme_override_font_sizes/font_size = 20
+text = "Alright, you've gotten this far; 
+show them what you've got!"
+horizontal_alignment = 1
+
+[node name="unmovable_box" parent="." instance=ExtResource("7_pqfbu")]
+position = Vector2(1098, 347)
+
+[node name="unmovable_box2" parent="." instance=ExtResource("7_pqfbu")]
+position = Vector2(1098, 217)
+
+[node name="lava" parent="." instance=ExtResource("8_etsvn")]
+position = Vector2(-5, -19)

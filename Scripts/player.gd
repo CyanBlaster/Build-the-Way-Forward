@@ -21,6 +21,10 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _process(_delta: float) -> void:
+	if(Input.is_action_just_pressed("skip")):
+		global.level += 1
+		reset = true
+	
 	if(reset):
 		reset = false
 		if(global.level == 1):
@@ -35,8 +39,18 @@ func _process(_delta: float) -> void:
 			get_tree().change_scene_to_file("res://Scenes/level_5.tscn")
 		elif(global.level == 6):
 			get_tree().change_scene_to_file("res://Scenes/level_6.tscn")
+		elif(global.level == 7):
+			get_tree().change_scene_to_file("res://Scenes/level_7.tscn")
+		elif(global.level == 8):
+			get_tree().change_scene_to_file("res://Scenes/level_8.tscn")
+		elif(global.level == 9):
+			get_tree().change_scene_to_file("res://Scenes/level_9.tscn")
+		elif(global.level == 10):
+			get_tree().change_scene_to_file("res://Scenes/level_10.tscn")
+		elif(global.level == 11):
+			get_tree().change_scene_to_file("res://Scenes/demo_end_screen.tscn")
 		else:
-			get_tree().change_scene_to_file("res://Scenes/level_1.tscn")
+			get_tree().change_scene_to_file("res://Scenes/level_0.tscn")
 	
 	
 	global.playerX = position.x
@@ -57,8 +71,17 @@ func _process(_delta: float) -> void:
 	
 	if(Input.is_action_just_pressed("reset")):
 		reset = true
+	
+	if(position.y > 620):
+		reset = true
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if(body.name.begins_with("enemy")):
+		reset = true
+
+
+
+func _on_area_2d_area_entered(area: Area2D) -> void:
+	if(area.name.begins_with("lava")):
 		reset = true

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b10xsgfg5jms5"
-path="res://.godot/imported/Flag_of_Libya_(1977–2011).svg.webp-5e0b2d251afc83ac9cde41dc320c039e.ctex"
+uid="uid://b3prygkhfwta8"
+path="res://.godot/imported/spikes.png-1e39ba846b6c2b2af0495d59400829b8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Flag_of_Libya_(1977–2011).svg.webp"
-dest_files=["res://.godot/imported/Flag_of_Libya_(1977–2011).svg.webp-5e0b2d251afc83ac9cde41dc320c039e.ctex"]
+source_file="res://Sprites/spikes.png"
+dest_files=["res://.godot/imported/spikes.png-1e39ba846b6c2b2af0495d59400829b8.ctex"]
 
 [params]
 

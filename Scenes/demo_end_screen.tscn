@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b7isc8kel5xbt"]
+
+[node name="Demo End Screen" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_left = 67.0
+offset_top = 176.0
+offset_right = 1096.0
+offset_bottom = 537.0
+theme_override_font_sizes/font_size = 64
+text = "Okay, that's the end of the demo!
+There will be more coming soon!
+
+Stay tuned! :D"
+horizontal_alignment = 1

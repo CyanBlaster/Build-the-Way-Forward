@@ -1,0 +1,64 @@
+[gd_scene load_steps=7 format=3 uid="uid://ddth2blsybra2"]
+
+[ext_resource type="Texture2D" uid="uid://cl8kb5ulwd6ko" path="res://Sprites/lava.png" id="1_34hvj"]
+[ext_resource type="Script" uid="uid://dhrsfbkcy4wh1" path="res://Scripts/lava.gd" id="1_gil3p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gil3p"]
+size = Vector2(1170, 72)
+
+[sub_resource type="Animation" id="Animation_gil3p"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("lava sprite:region_rect")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Rect2(0, 0, 287.66742, 45.510727)]
+}
+
+[sub_resource type="Animation" id="Animation_34hvj"]
+resource_name = "flow"
+length = 0.75
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("lava sprite:region_rect")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Rect2(0, 0, 287.66742, 45.510727), Rect2(0, 48.934235, 287.66742, 47.726944), Rect2(0, 96.882835, 287.66742, 46.117195)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jefjt"]
+_data = {
+&"RESET": SubResource("Animation_gil3p"),
+&"flow": SubResource("Animation_34hvj")
+}
+
+[node name="lava" type="Area2D" node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_gil3p")
+animation_player = NodePath("AnimationPlayer")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(576, 615)
+shape = SubResource("RectangleShape2D_gil3p")
+
+[node name="lava sprite" type="Sprite2D" parent="."]
+position = Vector2(575.5, 601)
+scale = Vector2(4.0731707, 2.3555555)
+texture = ExtResource("1_34hvj")
+region_enabled = true
+region_rect = Rect2(0, 0, 287.66742, 45.510727)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_jefjt")
+}

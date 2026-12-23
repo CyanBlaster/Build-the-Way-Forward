@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3 uid="uid://cxnpj74sngwq3"]
+
+[ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="1_3fthp"]
+[ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="1_i3ob1"]
+[ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="2_y0tjj"]
+[ext_resource type="PackedScene" uid="uid://ddth2blsybra2" path="res://Scenes/lava.tscn" id="4_hewxp"]
+[ext_resource type="PackedScene" uid="uid://dk2q7ntlpcfc3" path="res://Scenes/box.tscn" id="5_hewxp"]
+
+[node name="level_7" type="Node2D"]
+
+[node name="ground" parent="." instance=ExtResource("1_3fthp")]
+position = Vector2(1001, -128)
+
+[node name="ground2" parent="." instance=ExtResource("1_3fthp")]
+position = Vector2(-967, -104)
+
+[node name="Goal" parent="." instance=ExtResource("2_y0tjj")]
+position = Vector2(1075, 349)
+
+[node name="lava" parent="." instance=ExtResource("4_hewxp")]
+
+[node name="ground3" parent="." instance=ExtResource("1_3fthp")]
+position = Vector2(-2, 71)
+
+[node name="box" parent="." instance=ExtResource("5_hewxp")]
+position = Vector2(664, 552)
+
+[node name="box2" parent="." instance=ExtResource("5_hewxp")]
+position = Vector2(850, 552)
+
+[node name="Label" type="Label" parent="."]
+offset_left = 2.0
+offset_top = 137.0
+offset_right = 1156.0
+offset_bottom = 278.0
+theme_override_font_sizes/font_size = 32
+text = "Damn, that's hot!
+
+If only you big as those boxes...maybe you'd survive a float through there..."
+horizontal_alignment = 1
+
+[node name="Player" parent="." instance=ExtResource("1_i3ob1")]
+position = Vector2(37, 363)

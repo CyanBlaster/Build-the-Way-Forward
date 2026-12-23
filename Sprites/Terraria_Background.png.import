@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsb5htrku7wmx"
-path="res://.godot/imported/Arrow_JE2_BE1.png-7b572435eca3238b9eb6c4b86a3eb445.ctex"
+uid="uid://c3ftahyi8v2ox"
+path="res://.godot/imported/Terraria_Background.png-2f01edb5c00cd90142faa6f2cb8f4e09.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Arrow_JE2_BE1.png"
-dest_files=["res://.godot/imported/Arrow_JE2_BE1.png-7b572435eca3238b9eb6c4b86a3eb445.ctex"]
+source_file="res://Sprites/Terraria_Background.png"
+dest_files=["res://.godot/imported/Terraria_Background.png-2f01edb5c00cd90142faa6f2cb8f4e09.ctex"]
 
 [params]
 

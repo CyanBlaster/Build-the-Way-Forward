@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 1000.0
+const SPEED = 2000.0
 const JUMP_VELOCITY = -400.0
 var jump = false
 
@@ -26,5 +26,5 @@ func _physics_process(delta: float) -> void:
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	if(area.name.begins_with("arrow")):
 		queue_free()
-	else:
+	else: 
 		jump = true

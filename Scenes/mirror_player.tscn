@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://d1m8d3nb5t47v"]
+
+[ext_resource type="Script" uid="uid://cruqlbe1epfnn" path="res://Scripts/mirror_player.gd" id="1_5rn5e"]
+[ext_resource type="Texture2D" uid="uid://dqaxkquumn8ut" path="res://Sprites/icon.svg" id="1_gd8ct"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5rn5e"]
+radius = 29.0
+height = 74.0
+
+[node name="Mirror Player" type="CharacterBody2D"]
+script = ExtResource("1_5rn5e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_5rn5e")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(4.23193e-06, 1)
+scale = Vector2(0.45312506, 0.5859375)
+texture = ExtResource("1_gd8ct")
