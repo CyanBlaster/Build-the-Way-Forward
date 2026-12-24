@@ -1,12 +1,17 @@
-[gd_scene format=3 uid="uid://b7isc8kel5xbt"]
+[gd_scene load_steps=2 format=3 uid="uid://b7isc8kel5xbt"]
+
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://Scenes/background.tscn" id="1_bt0md"]
 
 [node name="Demo End Screen" type="Node2D"]
 
+[node name="Background" parent="." instance=ExtResource("1_bt0md")]
+
 [node name="Label" type="Label" parent="."]
-offset_left = 67.0
-offset_top = 176.0
-offset_right = 1096.0
-offset_bottom = 537.0
+offset_left = 58.0
+offset_top = 142.0
+offset_right = 1087.0
+offset_bottom = 503.0
+theme_override_colors/font_color = Color(0.7142713, 0.00038928151, 0.7142665, 1)
 theme_override_font_sizes/font_size = 64
 text = "Okay, that's the end of the demo!
 There will be more coming soon!

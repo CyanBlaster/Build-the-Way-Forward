@@ -17,3 +17,4 @@ shape = SubResource("CapsuleShape2D_5rn5e")
 position = Vector2(-1.2187496, -2.424031)
 scale = Vector2(1.2255859, 1.5848093)
 texture = ExtResource("2_7ei6k")
+flip_h = true

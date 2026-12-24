@@ -2,6 +2,8 @@ extends CharacterBody2D
 @export var arrowtracker : Label
 @export var idle : Sprite2D
 @export var moving : Sprite2D
+@export var bow_shoot : AudioStreamPlayer
+@export var jump : AudioStreamPlayer
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -500.0
@@ -13,10 +15,11 @@ func _physics_process(delta: float) -> void:
 		velocity += get_gravity() * delta
 
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
+		jump.play()
 		velocity.y = JUMP_VELOCITY
 
 	var direction := Input.get_axis("ui_left", "ui_right")
-	if direction:
+	if direction: 
 		velocity.x = direction * SPEED
 		idle.hide()
 		moving.show()
@@ -71,6 +74,7 @@ func _process(_delta: float) -> void:
 	arrowtracker.text = "Arrows: " + str(global.arrows)
 	
 	if(Input.is_action_just_pressed("fire") && global.arrows > 0):
+		bow_shoot.play()
 		global.arrows -= 1
 		var A = arrow.instantiate()
 		A.position.x = position.x
@@ -85,12 +89,9 @@ func _process(_delta: float) -> void:
 	if(Input.is_action_just_pressed("reset") or position.y > 620):
 		reset = true
 
-
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if(body.name.begins_with("enemy")):
 		reset = true
-
-
 
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	if(area.name.begins_with("lava")):

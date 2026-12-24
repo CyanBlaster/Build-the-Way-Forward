@@ -1,7 +1,7 @@
 [gd_scene load_steps=8 format=3 uid="uid://c0u8y1dc82ht6"]
 
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="1_s8nj6"]
-[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://background.tscn" id="1_vwg62"]
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://Scenes/background.tscn" id="1_vwg62"]
 [ext_resource type="Texture2D" uid="uid://bt3qo10hg6rcn" path="res://Sprites/ground.png" id="2_s8nj6"]
 [ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="3_qf6rc"]
 [ext_resource type="PackedScene" uid="uid://c0t6laxmnrgtf" path="res://Scenes/long_box.tscn" id="4_53xsp"]

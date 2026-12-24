@@ -1,8 +1,10 @@
-[gd_scene load_steps=6 format=3 uid="uid://dv65pnyqwby8w"]
+[gd_scene load_steps=8 format=3 uid="uid://dv65pnyqwby8w"]
 
 [ext_resource type="Script" uid="uid://csqnjf28qu2ac" path="res://Scripts/player.gd" id="1_4flbx"]
 [ext_resource type="Texture2D" uid="uid://dadmv24328arn" path="res://Sprites/player.png" id="2_cvnsp"]
+[ext_resource type="AudioStream" uid="uid://cl1m3w4cy2cqc" path="res://Audio/bow_shoot.mp3" id="2_vgqql"]
 [ext_resource type="Texture2D" uid="uid://bl3pq8dwa84j0" path="res://Sprites/player_moving.png" id="3_6t5aa"]
+[ext_resource type="AudioStream" uid="uid://4mhgwoj41nto" path="res://Audio/roblox-classic-jump.mp3" id="5_fkybt"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4flbx"]
 radius = 29.0
@@ -12,11 +14,16 @@ height = 74.0
 radius = 30.0
 height = 76.0
 
-[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("arrowtracker", "idle", "moving")]
+[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("arrowtracker", "idle", "moving", "bow_shoot", "jump")]
 script = ExtResource("1_4flbx")
 arrowtracker = NodePath("Label")
 idle = NodePath("Idle")
 moving = NodePath("Moving")
+bow_shoot = NodePath("BowShoot")
+jump = NodePath("RobloxClassicJump")
+
+[node name="BowShoot" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_vgqql")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(1, -2)
@@ -44,6 +51,9 @@ texture = ExtResource("2_cvnsp")
 position = Vector2(1.9999981, -1.9999981)
 scale = Vector2(1.46875, 1.46875)
 texture = ExtResource("3_6t5aa")
+
+[node name="RobloxClassicJump" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_fkybt")
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

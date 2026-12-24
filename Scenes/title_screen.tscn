@@ -1,9 +1,10 @@
-[gd_scene load_steps=5 format=3 uid="uid://dnbrjdy8qitwx"]
+[gd_scene load_steps=6 format=3 uid="uid://dnbrjdy8qitwx"]
 
 [ext_resource type="Script" uid="uid://dakxtxj5vj1rd" path="res://Scenes/title_screen.gd" id="1_klylv"]
 [ext_resource type="Texture2D" uid="uid://c3ftahyi8v2ox" path="res://Sprites/Terraria_Background.png" id="2_4gxqj"]
 [ext_resource type="Texture2D" uid="uid://dssutup7qcbx" path="res://Sprites/title_screen_icon.png" id="3_twnyg"]
 [ext_resource type="Texture2D" uid="uid://31hny3ojnfcv" path="res://Sprites/title_screen_text.png" id="4_twnyg"]
+[ext_resource type="AudioStream" uid="uid://cfde5k42m5vb6" path="res://Audio/(Steve vs The Terrarian) [Minecraft vs Terraria] - Journey's End.mp3" id="5_55kwv"]
 
 [node name="title_screen" type="Node2D"]
 script = ExtResource("1_klylv")
@@ -33,5 +34,9 @@ texture = ExtResource("3_twnyg")
 position = Vector2(592, 234)
 scale = Vector2(5.395833, 5.3958335)
 texture = ExtResource("4_twnyg")
+
+[node name="(steveVsTheTerrarian)[minecraftVsTerraria]Journey\'sEnd" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_55kwv")
+autoplay = true
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

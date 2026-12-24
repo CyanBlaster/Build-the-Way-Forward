@@ -5,5 +5,8 @@
 [node name="Background" type="Node2D"]
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(178, 592)
+position = Vector2(599.38586, 324.25)
+scale = Vector2(1.0197473, 1.0197473)
 texture = ExtResource("1_oabld")
+region_enabled = true
+region_rect = Rect2(671.5022, 0, 1457.8523, 633.0609)

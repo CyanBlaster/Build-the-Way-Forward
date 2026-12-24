@@ -1,13 +1,15 @@
-[gd_scene load_steps=4 format=3 uid="uid://b8581pyvgpq26"]
+[gd_scene load_steps=5 format=3 uid="uid://b8581pyvgpq26"]
 
 [ext_resource type="Script" uid="uid://83kxdjqh51cn" path="res://Scripts/arrow.gd" id="1_h5x2m"]
 [ext_resource type="Texture2D" uid="uid://c0bui88h021i0" path="res://Sprites/arrow.webp" id="2_40cdi"]
+[ext_resource type="AudioStream" uid="uid://bdni11i71etms" path="res://Audio/09 - EnemyDamage.wav" id="3_40cdi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kks1g"]
 size = Vector2(77, 14)
 
-[node name="arrow" type="Area2D"]
+[node name="arrow" type="Area2D" node_paths=PackedStringArray("enemy_damage")]
 script = ExtResource("1_h5x2m")
+enemy_damage = NodePath("09EnemyDamage")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(33.5, -1)
@@ -20,5 +22,8 @@ position = Vector2(38, -1)
 rotation = 0.7853982
 scale = Vector2(0.33515602, 0.33515602)
 texture = ExtResource("2_40cdi")
+
+[node name="09EnemyDamage" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_40cdi")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cfde5k42m5vb6"
+path="res://.godot/imported/(Steve vs The Terrarian) [Minecraft vs Terraria] - Journey's End.mp3-8798ab9fb90b1fb4fc2c9be9e55f914b.mp3str"
+
+[deps]
+
+source_file="res://Audio/(Steve vs The Terrarian) [Minecraft vs Terraria] - Journey's End.mp3"
+dest_files=["res://.godot/imported/(Steve vs The Terrarian) [Minecraft vs Terraria] - Journey's End.mp3-8798ab9fb90b1fb4fc2c9be9e55f914b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
