@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://b6hpisppommtt"]
 
-[ext_resource type="Texture2D" uid="uid://dqaxkquumn8ut" path="res://Sprites/icon.svg" id="1_38b7l"]
+[ext_resource type="Texture2D" uid="uid://ttn2mcruafhd" path="res://Sprites/stone_block.png" id="1_klgu4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0a20x"]
 size = Vector2(127, 129)
@@ -12,6 +12,6 @@ position = Vector2(-0.5, 0.5)
 shape = SubResource("RectangleShape2D_0a20x")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(0, 0.5)
-scale = Vector2(1, 1.0078125)
-texture = ExtResource("1_38b7l")
+position = Vector2(-0.5000019, -0.0039024353)
+scale = Vector2(1.9843751, 1.999878)
+texture = ExtResource("1_klgu4")

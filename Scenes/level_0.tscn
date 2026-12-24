@@ -1,11 +1,14 @@
-[gd_scene load_steps=5 format=3 uid="uid://mfuakucq8ypd"]
+[gd_scene load_steps=6 format=3 uid="uid://mfuakucq8ypd"]
 
 [ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="1_pspvu"]
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://background.tscn" id="1_vuqrd"]
 [ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="2_vuqrd"]
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="3_fxla4"]
 [ext_resource type="PackedScene" uid="uid://b6hpisppommtt" path="res://Scenes/unmovable_box.tscn" id="5_vuqrd"]
 
 [node name="level_0" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_vuqrd")]
 
 [node name="Label" type="Label" parent="."]
 offset_left = -2.0

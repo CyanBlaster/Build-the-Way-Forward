@@ -3,11 +3,13 @@
 [ext_resource type="Script" uid="uid://bg0np14wjqwf1" path="res://Scripts/enemy.gd" id="1_qi2p4"]
 [ext_resource type="Texture2D" uid="uid://d2iuwsecea0ds" path="res://Sprites/enemy.png" id="2_1f0kj"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_afpow"]
-size = Vector2(55, 58)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1f0kj"]
+radius = 23.5
+height = 48.0
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_iifgy"]
-size = Vector2(52, 55)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_afpow"]
+radius = 22.0
+height = 48.0
 
 [node name="enemy" type="CharacterBody2D"]
 script = ExtResource("1_qi2p4")
@@ -15,12 +17,12 @@ script = ExtResource("1_qi2p4")
 [node name="Area2D" type="Area2D" parent="."]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-position = Vector2(0.5, 1)
-shape = SubResource("RectangleShape2D_afpow")
+position = Vector2(1, 2)
+shape = SubResource("CapsuleShape2D_1f0kj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, 1)
-shape = SubResource("RectangleShape2D_iifgy")
+position = Vector2(1, 1)
+shape = SubResource("CapsuleShape2D_afpow")
 
 [node name="Enemy" type="Sprite2D" parent="."]
 position = Vector2(1, 3)

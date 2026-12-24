@@ -1,5 +1,6 @@
-[gd_scene load_steps=6 format=3 uid="uid://do5susri4tovh"]
+[gd_scene load_steps=7 format=3 uid="uid://do5susri4tovh"]
 
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://background.tscn" id="1_dvrgg"]
 [ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="1_wi344"]
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="2_f6i20"]
 [ext_resource type="PackedScene" uid="uid://dnwpylh8mil26" path="res://Scenes/spikes.tscn" id="3_dvrgg"]
@@ -7,6 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://bvvulu0vqpf5c" path="res://Scenes/sander.tscn" id="5_f6i20"]
 
 [node name="level_4" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_dvrgg")]
 
 [node name="Player" parent="." instance=ExtResource("2_f6i20")]
 position = Vector2(55, 337)
@@ -43,7 +46,7 @@ text = "Fun Fact: You can sand sharp things to dull them!"
 position = Vector2(1066, 285)
 
 [node name="Sander" parent="." instance=ExtResource("5_f6i20")]
-position = Vector2(176, 182)
+position = Vector2(167, 359)
 
 [node name="Sander2" parent="." instance=ExtResource("5_f6i20")]
-position = Vector2(123, 285)
+position = Vector2(110, 356)

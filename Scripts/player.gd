@@ -1,5 +1,7 @@
 extends CharacterBody2D
 @export var arrowtracker : Label
+@export var idle : Sprite2D
+@export var moving : Sprite2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -500.0
@@ -16,8 +18,19 @@ func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:
 		velocity.x = direction * SPEED
+		idle.hide()
+		moving.show()
+		if(direction > 0):
+			idle.flip_h = false
+			moving.flip_h = false
+		elif(direction < 0):
+			idle.flip_h = true
+			moving.flip_h = true
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
+		idle.show()
+		moving.hide()
+		
 	move_and_slide()
 
 func _process(_delta: float) -> void:
@@ -69,10 +82,7 @@ func _process(_delta: float) -> void:
 	else:
 		arrowtracker.show()
 	
-	if(Input.is_action_just_pressed("reset")):
-		reset = true
-	
-	if(position.y > 620):
+	if(Input.is_action_just_pressed("reset") or position.y > 620):
 		reset = true
 
 

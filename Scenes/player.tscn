@@ -1,26 +1,26 @@
-[gd_scene load_steps=5 format=3 uid="uid://dv65pnyqwby8w"]
+[gd_scene load_steps=6 format=3 uid="uid://dv65pnyqwby8w"]
 
 [ext_resource type="Script" uid="uid://csqnjf28qu2ac" path="res://Scripts/player.gd" id="1_4flbx"]
-[ext_resource type="Texture2D" uid="uid://dqaxkquumn8ut" path="res://Sprites/icon.svg" id="2_onrkg"]
+[ext_resource type="Texture2D" uid="uid://dadmv24328arn" path="res://Sprites/player.png" id="2_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://bl3pq8dwa84j0" path="res://Sprites/player_moving.png" id="3_6t5aa"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4flbx"]
 radius = 29.0
 height = 74.0
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cvnsp"]
-size = Vector2(60, 76)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6t5aa"]
+radius = 30.0
+height = 76.0
 
-[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("arrowtracker")]
+[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("arrowtracker", "idle", "moving")]
 script = ExtResource("1_4flbx")
 arrowtracker = NodePath("Label")
+idle = NodePath("Idle")
+moving = NodePath("Moving")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, -2)
 shape = SubResource("CapsuleShape2D_4flbx")
-
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(4.23193e-06, 1)
-scale = Vector2(0.45312506, 0.5859375)
-texture = ExtResource("2_onrkg")
 
 [node name="Label" type="Label" parent="."]
 offset_left = -36.0
@@ -32,8 +32,18 @@ text = "Arrows: 0"
 [node name="Area2D" type="Area2D" parent="."]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-position = Vector2(0, 1)
-shape = SubResource("RectangleShape2D_cvnsp")
+position = Vector2(1, -2)
+shape = SubResource("CapsuleShape2D_6t5aa")
+
+[node name="Idle" type="Sprite2D" parent="."]
+position = Vector2(2.500006, -1.5000008)
+scale = Vector2(1.328125, 1.453125)
+texture = ExtResource("2_cvnsp")
+
+[node name="Moving" type="Sprite2D" parent="."]
+position = Vector2(1.9999981, -1.9999981)
+scale = Vector2(1.46875, 1.46875)
+texture = ExtResource("3_6t5aa")
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

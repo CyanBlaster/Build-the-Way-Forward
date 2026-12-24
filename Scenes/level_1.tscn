@@ -1,12 +1,15 @@
-[gd_scene load_steps=6 format=3 uid="uid://crpxsb547hw6j"]
+[gd_scene load_steps=7 format=3 uid="uid://crpxsb547hw6j"]
 
 [ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="1_6444e"]
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://background.tscn" id="1_evi0p"]
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="2_evi0p"]
 [ext_resource type="PackedScene" uid="uid://dk2q7ntlpcfc3" path="res://Scenes/box.tscn" id="4_xrdnt"]
 [ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="5_6444e"]
 [ext_resource type="PackedScene" uid="uid://bi4iciajhaya4" path="res://Scenes/small_box.tscn" id="5_wrinw"]
 
 [node name="Level 1" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_evi0p")]
 
 [node name="Goal" parent="." instance=ExtResource("1_6444e")]
 position = Vector2(1076, 502)

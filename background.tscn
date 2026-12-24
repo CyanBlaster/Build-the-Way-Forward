@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://cro4q8em5lcde"]
+
+[ext_resource type="Texture2D" uid="uid://c3ftahyi8v2ox" path="res://Sprites/Terraria_Background.png" id="1_oabld"]
+
+[node name="Background" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(178, 592)
+texture = ExtResource("1_oabld")

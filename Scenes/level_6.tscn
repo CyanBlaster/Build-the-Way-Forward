@@ -1,5 +1,6 @@
-[gd_scene load_steps=8 format=3 uid="uid://l8vt1wa0dyvy"]
+[gd_scene load_steps=9 format=3 uid="uid://l8vt1wa0dyvy"]
 
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://background.tscn" id="1_b33os"]
 [ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="1_d0oas"]
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="2_yb6aw"]
 [ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="3_yb6aw"]
@@ -9,6 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://cdiko1a5y7di7" path="res://Scenes/arrow_collectible.tscn" id="7_rkygx"]
 
 [node name="level_6" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_b33os")]
 
 [node name="ground" parent="." instance=ExtResource("1_d0oas")]
 

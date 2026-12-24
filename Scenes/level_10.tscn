@@ -1,5 +1,6 @@
-[gd_scene load_steps=9 format=3 uid="uid://dwkpbbclahur7"]
+[gd_scene load_steps=10 format=3 uid="uid://dwkpbbclahur7"]
 
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://background.tscn" id="1_r7uni"]
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="1_yeb0u"]
 [ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="2_t785m"]
 [ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="3_t785m"]
@@ -11,11 +12,13 @@
 
 [node name="level_10" type="Node2D"]
 
+[node name="Background" parent="." instance=ExtResource("1_r7uni")]
+
 [node name="Player" parent="." instance=ExtResource("1_yeb0u")]
 position = Vector2(60, 368)
 
 [node name="Goal" parent="." instance=ExtResource("2_t785m")]
-position = Vector2(1069, 65)
+position = Vector2(1074, 73)
 
 [node name="ground" parent="." instance=ExtResource("3_t785m")]
 position = Vector2(-486, -180)
@@ -24,7 +27,7 @@ position = Vector2(-486, -180)
 position = Vector2(1042, -172)
 
 [node name="ground3" parent="." instance=ExtResource("3_t785m")]
-position = Vector2(296, 0)
+position = Vector2(0, 39)
 
 [node name="enemy" parent="." instance=ExtResource("4_i7t2s")]
 position = Vector2(502, 43)
@@ -42,34 +45,34 @@ position = Vector2(580, 11)
 position = Vector2(643, 31)
 
 [node name="Arrow Collectible" parent="." instance=ExtResource("5_pqfbu")]
-position = Vector2(163, 382)
+position = Vector2(65, 212)
 
 [node name="Arrow Collectible2" parent="." instance=ExtResource("5_pqfbu")]
-position = Vector2(163, 312)
+position = Vector2(65, 259)
 
 [node name="Arrow Collectible3" parent="." instance=ExtResource("5_pqfbu")]
-position = Vector2(168, 354)
+position = Vector2(65, 116)
 
 [node name="Arrow Collectible4" parent="." instance=ExtResource("5_pqfbu")]
-position = Vector2(215, 356)
+position = Vector2(65, 164)
 
 [node name="Arrow Collectible5" parent="." instance=ExtResource("5_pqfbu")]
-position = Vector2(130, 345)
+position = Vector2(65, 306)
 
 [node name="box" parent="." instance=ExtResource("6_etsvn")]
-position = Vector2(567, 75)
+position = Vector2(563, 74)
 
 [node name="box2" parent="." instance=ExtResource("6_etsvn")]
-position = Vector2(565, 192)
+position = Vector2(563, 188)
 
 [node name="box3" parent="." instance=ExtResource("6_etsvn")]
 position = Vector2(563, 302)
 
 [node name="Label" type="Label" parent="."]
-offset_left = -32.0
-offset_top = 101.0
-offset_right = 418.0
-offset_bottom = 124.0
+offset_left = 48.0
+offset_top = 264.0
+offset_right = 498.0
+offset_bottom = 323.0
 theme_override_font_sizes/font_size = 20
 text = "Alright, you've gotten this far; 
 show them what you've got!"
@@ -79,7 +82,7 @@ horizontal_alignment = 1
 position = Vector2(1098, 347)
 
 [node name="unmovable_box2" parent="." instance=ExtResource("7_pqfbu")]
-position = Vector2(1098, 217)
+position = Vector2(1098, 219)
 
 [node name="lava" parent="." instance=ExtResource("8_etsvn")]
-position = Vector2(-5, -19)
+position = Vector2(-3, -5)

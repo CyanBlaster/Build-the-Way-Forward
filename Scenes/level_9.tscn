@@ -1,5 +1,6 @@
-[gd_scene load_steps=8 format=3 uid="uid://dic8xr56erg3k"]
+[gd_scene load_steps=9 format=3 uid="uid://dic8xr56erg3k"]
 
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://background.tscn" id="1_066uc"]
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="1_fdw5x"]
 [ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="2_2yhr7"]
 [ext_resource type="PackedScene" uid="uid://c2ugiwn6dsajc" path="res://Scenes/ground.tscn" id="3_2yhr7"]
@@ -9,6 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://dk2q7ntlpcfc3" path="res://Scenes/box.tscn" id="7_qv3nj"]
 
 [node name="level_9" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_066uc")]
 
 [node name="Player" parent="." instance=ExtResource("1_fdw5x")]
 position = Vector2(87, 421)
@@ -23,10 +26,10 @@ position = Vector2(2, -123)
 position = Vector2(989, 423)
 
 [node name="unmovable_long_box" parent="." instance=ExtResource("5_rybd0")]
-position = Vector2(438, 90)
+position = Vector2(461, 182)
 
 [node name="small box" parent="." instance=ExtResource("6_qv3nj")]
-position = Vector2(631, 48)
+position = Vector2(683, 151)
 
 [node name="box" parent="." instance=ExtResource("7_qv3nj")]
-position = Vector2(455, -33)
+position = Vector2(484, 70)

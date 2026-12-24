@@ -1,7 +1,8 @@
-[gd_scene load_steps=7 format=3 uid="uid://c0u8y1dc82ht6"]
+[gd_scene load_steps=8 format=3 uid="uid://c0u8y1dc82ht6"]
 
 [ext_resource type="PackedScene" uid="uid://dv65pnyqwby8w" path="res://Scenes/player.tscn" id="1_s8nj6"]
-[ext_resource type="Texture2D" uid="uid://dqaxkquumn8ut" path="res://Sprites/icon.svg" id="2_vwg62"]
+[ext_resource type="PackedScene" uid="uid://cro4q8em5lcde" path="res://background.tscn" id="1_vwg62"]
+[ext_resource type="Texture2D" uid="uid://bt3qo10hg6rcn" path="res://Sprites/ground.png" id="2_s8nj6"]
 [ext_resource type="PackedScene" uid="uid://cw543lofovouv" path="res://Scenes/goal.tscn" id="3_qf6rc"]
 [ext_resource type="PackedScene" uid="uid://c0t6laxmnrgtf" path="res://Scenes/long_box.tscn" id="4_53xsp"]
 
@@ -9,9 +10,11 @@
 size = Vector2(181, 3559)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_16pka"]
-size = Vector2(349, 3573)
+size = Vector2(352, 3573)
 
 [node name="level_3" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_vwg62")]
 
 [node name="Player" parent="." instance=ExtResource("1_s8nj6")]
 position = Vector2(58, 548)
@@ -23,20 +26,20 @@ position = Vector2(80.5, 2362.5)
 shape = SubResource("RectangleShape2D_1jdk1")
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
-position = Vector2(80.25, 616)
-scale = Vector2(1.4023433, 0.53125)
-texture = ExtResource("2_vwg62")
+position = Vector2(81, 615.5)
+scale = Vector2(0.7109375, 1.0156235)
+texture = ExtResource("2_s8nj6")
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="."]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
-position = Vector2(974.5, 2384.5)
+position = Vector2(976, 2384.5)
 shape = SubResource("RectangleShape2D_16pka")
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2"]
-position = Vector2(975, 629)
-scale = Vector2(2.7460945, 0.53125)
-texture = ExtResource("2_vwg62")
+position = Vector2(975.99994, 623)
+scale = Vector2(1.3750002, 0.7812492)
+texture = ExtResource("2_s8nj6")
 
 [node name="Goal" parent="." instance=ExtResource("3_qf6rc")]
 position = Vector2(1073, 513)
