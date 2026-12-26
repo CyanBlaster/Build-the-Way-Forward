@@ -15,4 +15,6 @@ Space to Jump.
 C to shoot arrows.
 Use Mouse to interact with various objects.
 
+PSA:No AI was used in the making of this.
+
 Update 1.1: Made it so that players can no longer just fly across.
