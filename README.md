@@ -1,6 +1,8 @@
 Unseen Interference
 
-A unique take on the platformer genre based of Scratch Platformers. Use your cursor to help your player get to the goal!
+<img width="732" height="318" alt="Screenshot 2026-12-24 140801" src="https://github.com/user-attachments/assets/95cc28cf-9097-4794-8f8e-cefc38cfc454" />
+
+A unique take on the platformer genre where the cursor itself needs to help the protagonist reach their objective. Use your cursor to help your player get to the goal!
 Requires Keyboard to play.
 
 This game was based off the Scratch Platformer games I used to play, but with a little twist at the end. I also wanted to explore how I could combine the concept of the point and click game with a regular
